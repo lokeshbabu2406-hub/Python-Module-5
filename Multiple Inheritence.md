@@ -60,3 +60,5 @@ Addition: 6.0
 Subtraction: -2.0
 Division: 0.5
 ```
+## result
+Thus the program demonstrates multiple inheritance by performing basic arithmetic operations — Addition, Subtraction, and Division — using three classes has been executed successfully.
